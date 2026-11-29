@@ -15,7 +15,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | **Worst-case** (hoge churn 10%, alleen Basis) | 3 | €447 | €220 | 73% | ~€182 | ~€105 |
 | **Base-case** (mix 5 Basis + 5 Pro, 4% churn) | 10 | €1.990 | €700 | 70% | ~€1.032 | ~€595 |
-| **Best-case** (25 klanten, gemiddeld €210/mnd) | 25 | €5.250 | €1.650 | 71% | ~€2.880 | ~€1.670 |
+| **Best-case** (25 klanten, gemiddeld €210/mnd) | 25 | €5.250 | €1.650 | 70,5% | ~€2.880 | ~€1.660 |
 
 - **Gevoeligheid:** Bij stijgende belminuten (+50% verbruik) blijft de brutomarge >60% dankzij harde bundellimieten (150/350 min, daarna €0,30/extra min). Grootste risico is **niet** API-kost maar **acquisitietijd/CAC** als koude B2B-conversie <5% blijft.
 - **Tijd tot eerste mogelijke omzet:** **7–14 dagen** na goedkeuring (€250 pilot).
@@ -31,7 +31,7 @@
 | Scenario (Maand 6, mix €9,99 bundel + €39,99 jaar, 15% Apple) | Maanddownloads | Conversie | Bruto omzet/mnd | Acquisitie (UGC/ASA) + Apple + Refunds | Netto/mnd (BE BV 20%*) |
 | --- | --- | --- | --- | --- | --- |
 | **Worst-case** (alleen organisch/RingSizer, 2,5% conv) | 1.500 | 2,5% | €375 | €220 | ~€124 |
-| **Base-case** (RingSizer + micro-UGC, 6% conv, €18 gem. order) | 6.000 | 6,0% | €6.480 | €3.166 (incl. €2.000 UGC) | ~€2.651 |
+| **Base-case** (RingSizer + micro-UGC, 6% conv, €18 gem. order) | 6.000 | 6,0% | €6.480 | €3.220 (incl. €2.000 UGC + €54 API) | ~€2.608 |
 | **Best-case** (virale UGC-loop, 9% conv, €22 gem. order) | 20.000 | 9,0% | €39.600 | €15.128 (incl. €8.000 UGC) | ~€19.578 |
 
 - **Gevoeligheid:** Extreem gevoelig voor **CAC (UGC/ASA)** en **conversie**. Als betaalde acquisitie >€12 per betalende koper kost bij een €9,99 bundel, is het model direct verlieslatend!
