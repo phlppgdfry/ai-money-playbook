@@ -1,7 +1,7 @@
 {
   "section": "pitfalls",
   "title": "Valkuilen & anti-patronen",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-30",
   "items": [
     {
       "id": "ai-app-retention-paradox",
@@ -87,6 +87,16 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "exp-designer-02",
+      "title": "Het Validatie-Illussie door Vrienden en Familie",
+      "severity": "middel",
+      "myth": "Positieve feedback van onze directe omgeving en social media-connecties is een valide bewijs van product-market fit.",
+      "reality": "Mensen in je sociale bubbel durven zelden de harde waarheid te vertellen, waardoor je waardevolle budget investeert op basis van beleefdheidsverklaringen in plaats van harde betalingsintentie.",
+      "instead": "Eis onmiddellijke financiële commitment (voorintekening of pre-order met geld) voordat je ook maar één regel code schrijft voor een nieuwe AI-functionaliteit.",
+      "addedAt": "2026-11-30",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "section": "emerging",
   "title": "Nieuwe dingen & opkomende kansen",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-30",
   "items": [
     {
       "id": "outcome-based-pricing",
@@ -76,6 +76,17 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "handmatige-dossiercontrole-zorg-en-welzijn",
+      "title": "Handmatige dossiercontrole in de eerstelijnszorg",
+      "stage": "Vroeg",
+      "horizon": "2026-2027",
+      "summary": "Administratieve medewerkers besteden uren aan het handmatig controleren van zorgdossiers op conformiteit met complexe declaratieregels.",
+      "whyNow": "Strenge regeluitleg en personeelstekorten zorgen voor opstapeling van administratieve achterstanden en misgelopen declaraties.",
+      "example": "Urenverslindende handmatige controle van declaraties leidt tot vertraagde uitbetalingen en onnodige administratieve kosten.",
+      "addedAt": "2026-11-30",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

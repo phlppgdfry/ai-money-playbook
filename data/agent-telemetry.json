@@ -1,8 +1,69 @@
 {
   "section": "agent-telemetry",
   "title": "Agent Activity, Costs & Reliability",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-30",
   "runs": [
+    {
+      "id": "run-mx3ovqs8",
+      "date": "2026-11-30",
+      "week": "2026-W49",
+      "provider": "gemini",
+      "liveResearchPoolsUsed": 2,
+      "totalPools": 4,
+      "pools": [
+        {
+          "pool": "b2b-vertical-eu",
+          "live": false,
+          "source": "none"
+        },
+        {
+          "pool": "consumer-apps",
+          "live": true,
+          "source": "apple-itunes-public"
+        },
+        {
+          "pool": "distribution-deals",
+          "live": true,
+          "source": "hn-algolia-public"
+        },
+        {
+          "pool": "monetization-risks",
+          "live": false,
+          "source": "none"
+        }
+      ],
+      "quarantined": [
+        {
+          "agent": "money-leak-detector",
+          "id": "gemiste-telefoongesprekken-lokale-dienstverleners",
+          "reasons": [
+            "bedrag/omzetclaim zonder live bron"
+          ]
+        },
+        {
+          "agent": "regulation-deadline-scout",
+          "id": "eu-ai-act-prohibited-practices-art-5",
+          "reasons": [
+            "bedrag/omzetclaim zonder live bron",
+            "percentage/conversieclaim zonder live bron"
+          ]
+        },
+        {
+          "agent": "experiment-kill-criteria-analyst",
+          "id": "exp-designer-01",
+          "reasons": [
+            "percentage/conversieclaim zonder live bron"
+          ]
+        }
+      ],
+      "quotaExhausted": false,
+      "enginesExecuted": 12,
+      "itemsAdded": 15,
+      "costCapReached": false,
+      "failures": [],
+      "estimatedCostUsd": 0.0146,
+      "durationMs": 31915
+    },
     {
       "id": "run-mwwu8heq",
       "date": "2026-11-26",

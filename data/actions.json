@@ -1,7 +1,7 @@
 {
   "section": "actions",
   "title": "Concrete acties & playbooks",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-30",
   "items": [
     {
       "id": "playbook-appstore-cal-ai",
@@ -164,6 +164,30 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "agency-saas-item-01",
+      "title": "AI-gestuurde rooster- en capaciteitsplanner voor regionale transporteurs",
+      "track": "Spoor 7: Logistieke micro-SaaS",
+      "timeToFirstEuro": "4-6 weken",
+      "riskLevel": "Gemiddeld",
+      "fitReason": "Lokale transport- en distributiebedrijven worstelen met handmatige personeelsplanning en voertuiginzet; een bestaand bureau-traject kan dit direct omzetten naar een herbruikbare SaaS-oplossing zonder complexe hardware-integraties.",
+      "steps": [
+        {
+          "id": "step-01",
+          "text": "Voer een betaalde pilot uit met één lokale transporteur in de Benelux om het handmatige roosterproces in kaart te brengen."
+        },
+        {
+          "id": "step-02",
+          "text": "Bouw een minimale workflow-omgeving (MVP) om ritten en chauffeursschifts automatisch te optimaliseren."
+        },
+        {
+          "id": "step-03",
+          "text": "Evalueer de tijdsbesparing na vier weken en zet het handmatige adviestraject om in een maandelijks softwareabonnement."
+        }
+      ],
+      "addedAt": "2026-11-30",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

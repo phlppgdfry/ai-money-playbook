@@ -1,7 +1,7 @@
 {
   "section": "patterns",
   "title": "Patronen achter het succes",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-30",
   "items": [
     {
       "id": "distribution-beats-code",
@@ -109,6 +109,36 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "hn-distribution-after-free-creation-47112916",
+      "title": "Distributie als bottleneck nu AI-creatie gratis wordt",
+      "category": "Distribution Arbitrage Analyst",
+      "summary": "Onderzoek naar hoe distributie de primaire uitdaging wordt nu AI de productiekosten van software en content vrijwel naar nul reduceert.",
+      "mechanism": "Omdat iedereen in hoog tempo generieke toepassingen kan bouwen, verschuift de waarde volledig van creatie naar unieke distributiekanalen en directe relaties met de eindgebruiker.",
+      "evidence": "Gedocumenteerd in Hacker News discussies over de toekomst van software-distributie bij nul-marges voor creatie.",
+      "addedAt": "2026-11-30",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "portfolio-allocation-rule-focus-max",
+      "title": "Strenge kapitaalstop bij meer dan twee gelijktijdige experimenten",
+      "category": "Kapitaalallocatie",
+      "summary": "Beperk actieve operationele inzet tot maximaal twee gevalideerde sporen om versnippering van schaarse middelen te voorkomen.",
+      "mechanism": "Door kapitaal en tijd strikt te labelen voor maximaal twee lopende projecten, dwing je harde keuzes af en voorkom je dat marginaal presterende experimenten middelen opslokken.",
+      "evidence": "Interne analyse op basis van eerdere projectfragmentatie; geen harde externe cijfers beschikbaar.",
+      "evidenceLevel": "HYPOTHESIS",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "portfolio-synergy-kill-switch",
+      "title": "Harde kill-switch op basis van retentiedrempels in plaats van groeiverwachtingen",
+      "category": "Portfoliostrategie",
+      "summary": "Koppel budgetherschikking direct aan bewezen retentiecijfers in plaats van optimistische acquisitiedoelstellingen.",
+      "mechanism": "Wanneer experimenten na een vaste periode niet voldoen aan de minimale retentiecriteria, wordt het resterende kapitaal onmiddellijk herverdeeld naar het best presterende spoor.",
+      "evidence": "Gebaseerd op theoretische portfolio-optimalisatie; ontbeert empirische validatie uit externe bronnen.",
+      "evidenceLevel": "HYPOTHESIS",
+      "addedAt": "2026-11-30"
     }
   ]
 }

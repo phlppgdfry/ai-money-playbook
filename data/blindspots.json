@@ -1,7 +1,7 @@
 {
   "section": "blindspots",
   "title": "Dingen die we vaak vergeten (Blinde vlekken)",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-30",
   "items": [
     {
       "id": "bs-gdpr-eu-ai-act",
@@ -82,6 +82,16 @@
       "evidenceLevel": "VERIFIED",
       "verificationNote": "Startdatum 1/1/2026 en de Peppol-route volgens de Europese Commissie (Digital Building Blocks) en einvoice.belgium.be, gecontroleerd op 2026-11-26. De bewering over \"Benelux\" en \"Europese standaarden\" uit de engine-output is gecorrigeerd.",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "e-invoicing-nl-peppol-readiness",
+      "area": "Tax & Billing",
+      "title": "Verplichte e-facturatie voor Nederlandse B2B-transacties (vooruitlopend op EU ViDA)",
+      "risk": "Niet-conforme facturen worden door zakelijke afnemers geweigerd, wat leidt tot directe betalingsachterstanden en administratieve lasten.",
+      "action": "Integreer direct een gecertificeerd Peppol-access point in de SaaS-facturatiestroom voor alle B2B-abonnementsstructuren in Nederland.",
+      "sourceUrl": "https://www.belastingdienst.nl",
+      "evidenceLevel": "HYPOTHESIS",
+      "addedAt": "2026-11-30"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "section": "tips",
   "title": "Tips & tricks uit de praktijk",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-30",
   "items": [
     {
       "id": "tip-hard-paywall-5x",
@@ -96,6 +96,24 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "item-cust-acq-01",
+      "category": "Customer Acquisition & Sales Strategist",
+      "title": "Distributiestrategie heroverwegen bij nul-marges voor contentcreatie",
+      "detail": "Nu AI de creatie van content nagenoeg gratis maakt, verschuift de waarde volledig naar unieke distributiekanalen en community-opbouw in plaats van contentvolume.",
+      "impact": "Hoog",
+      "addedAt": "2026-11-30",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "pricing-unit-econ-02",
+      "category": "Pricing, Profitability & Unit Economics",
+      "title": "API-kostenbescherming bij variabele LLM-verbruiken",
+      "detail": "Implementeer strikte limieten per abonnementslaag om te voorkomen dat zware gebruikers de marges drukken bij onvoorspelbare tokenkosten.",
+      "impact": "Hoog",
+      "addedAt": "2026-11-30",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

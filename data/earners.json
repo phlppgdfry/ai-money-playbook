@@ -1,7 +1,7 @@
 {
   "section": "earners",
   "title": "Wie echt geld verdient met AI",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-30",
   "items": [
     {
       "id": "danny-postma-headshotpro",
@@ -192,6 +192,46 @@
       "keyLesson": "Geverifieerde transparantie (zoals TrustMRR) is zelf een sterk marketingkanaal geworden in een markt vol neppe screenshots.",
       "sourceUrl": "https://trustmrr.com",
       "addedAt": "2026-11-21"
+    },
+    {
+      "id": "lens-scan-identify-anything",
+      "name": "Lens Scan Team",
+      "teamSize": "small-team",
+      "teamType": "small-team",
+      "product": "Lens Scan: Identify Anything",
+      "category": "Consumer AI Scanner",
+      "reportedRevenue": "Niet bekendgemaakt",
+      "monthlyUsdEstimate": 0,
+      "revenueModel": "In-app aankopen / Abonnementen",
+      "marginNote": "Hoge marge typisch voor mobiele scanner-apps, afhankelijk van API-kosten voor computer vision.",
+      "distributionChannel": "Apple App Store",
+      "verification": "schatting",
+      "verificationNote": "Geen harde omzetcijfers bekend; gebaseerd op publieke App Store positie en 20949 reviews.",
+      "howItWorks": "Gebruikers maken een foto van planten, insecten of munten om direct via AI identificatie en informatie te krijgen.",
+      "keyLesson": "Visuele herkenning van alledaagse objecten via de smartphone camera blijft een populaire en schaalbare consumenten-applicatie.",
+      "sourceUrl": "https://apps.apple.com/us/app/lens-scan-identify-anything/id6560107458?uo=4",
+      "evidenceLevel": "ESTIMATE",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "lensai-identifier-image-search",
+      "name": "LensAI Team",
+      "teamSize": "small-team",
+      "teamType": "small-team",
+      "product": "LensAI・Identifier・Image Search",
+      "category": "Consumer AI Scanner",
+      "reportedRevenue": "Niet bekendgemaakt",
+      "monthlyUsdEstimate": 0,
+      "revenueModel": "In-app aankopen / Abonnementen",
+      "marginNote": "Standaard app store margeverdeling minus AI-infrastructuur.",
+      "distributionChannel": "Apple App Store",
+      "verification": "schatting",
+      "verificationNote": "Gebaseerd op publieke App Store data met 9929 reviews, zonder geverifieerde financiële rapportages.",
+      "howItWorks": "Combineert objectherkenning voor dieren, planten, munten en sieraden in een enkele mobiele interface.",
+      "keyLesson": "Niche-identificatie bundelen in één brede 'identifier'-app verlaagt de drempel voor massaad consumentengebruik.",
+      "sourceUrl": "https://apps.apple.com/us/app/lensai-identifier-image-search/id1663862037?uo=4",
+      "evidenceLevel": "ESTIMATE",
+      "addedAt": "2026-11-30"
     }
   ]
 }
