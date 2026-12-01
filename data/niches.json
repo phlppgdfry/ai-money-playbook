@@ -1,13 +1,13 @@
 {
   "section": "niches",
   "title": "App Store Niches (Live Appfigures Data)",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-01",
   "portfolioContext": [
     {
       "name": "Hand Mirror: HD, Light & Zoom",
       "platform": "iOS / iPadOS",
       "productId": 338063291072,
-      "footprint": "#14 op 'mirror with light' (pop 24), #19 op 'mirror' (pop 30), #20 op 'mirror app' (pop 53)"
+      "footprint": "#16 op 'mirror with light' (pop 24), #17 op 'mirror' (pop 30), #22 op 'camera mirror' (pop 5)"
     },
     {
       "name": "Mirror Mate - Menubar Mirror",
@@ -19,7 +19,7 @@
       "name": "RingSizer – Ring Size Tool",
       "platform": "iOS",
       "productId": 338677961569,
-      "footprint": "#1 op 'ring size tool' (pop 5), #11 op 'ring size chart' (pop 5), #32 op 'measure ring size' (pop 5)"
+      "footprint": "#1 op 'ring size tool' (pop 5), #6 op 'ring size chart' (pop 5), #25 op 'measure ring size' (pop 5)"
     }
   ],
   "items": [
