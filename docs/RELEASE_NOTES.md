@@ -23,5 +23,8 @@
    - Gerealiseerde omzet uit nieuwe experimenten staat eerlijk op **€0** tot echte betalingen plaatsvinden.
 
 ## Openstaande risico's & Roadmap na merge
-- **Direct na merge (P1):** 1 gecontroleerde handmatige `workflow_dispatch` draaien op `Weekly AI Knowledge Expansion Agents` om de echte GitHub Models-authenticatie en PR-creatie op GitHub Runners live te bevestigen.
-- **Commercieel (na jouw goedkeuring):** Live testnummer voor Experiment A opzetten (€50 binnen €150 budget) → eerste 10 persoonlijke prospect-gesprekken → doel: ≥1 betaalde €250 pilot binnen 14 dagen.
+- **Fase 2 Afgesloten (2 dec 2026, `main` @ `2e00fc5`):**
+  - PR #9 (`3d3852f`) en PR #11 (`2e00fc5`, Appfigures 2026-W49 sync) zijn gemerged en live gedeployed op GitHub Pages.
+  - PR #10 (`dd84209`, Cloud Engines 2026-W49) is gesloten zonder merge wegens onvoldoende live brondekking (2/4 pools), 0 `VERIFIED` items en semantische duplicaten.
+  - Openstaande PR's: **0** · CI (`verify` + CodeQL): **groen** · `npm test`: **35/35 geslaagd**.
+- **Fase 3 — External Validation & First Revenue:** Zie [docs/PHASE_3_HANDOFF.md](PHASE_3_HANDOFF.md). Wacht op expliciete eigenaarstoestemming voor Experiment A (Vlaamse CV-installateurs, max. €150, eerste 10 gesprekken `NOT CONDUCTED`).

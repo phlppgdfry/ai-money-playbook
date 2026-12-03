@@ -52,4 +52,4 @@ npm run build       # Schema-validatie + PII/secret-scan + static build naar dis
 npm run agent:dry-run
 ```
 
-Zie [AUDIT.md](AUDIT.md) en [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md) voor auditresultaten en release-details.
+Zie [AUDIT.md](AUDIT.md), [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md), [docs/phase-2/PHASE_2_MARKET_VALIDATION_REPORT.md](docs/phase-2/PHASE_2_MARKET_VALIDATION_REPORT.md) en [docs/PHASE_3_HANDOFF.md](docs/PHASE_3_HANDOFF.md) voor auditresultaten, Fase 2-dossiers en de Fase 3-overdracht.
