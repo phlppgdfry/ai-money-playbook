@@ -240,8 +240,16 @@ function renderPipelineAndCrm(pipeline) {
     listEl.innerHTML = state.crm.map((item, idx) => `
       <div class="crm-item">
         <div>
-          <strong>${esc(item.company)}</strong> <span class="badge badge-accent">${esc(item.stage)}</span>
-          <div class="muted">${esc(item.note || 'Geen notitie')}</div>
+          <strong>${esc(item.company)}</strong>
+          <span class="badge badge-accent">${esc(item.stage)}</span>
+          <span class="badge">${esc(item.provenance || 'OWNER_FACT')}</span>
+          <div class="muted" style="font-size:12px">
+            ${esc(item.createdAt || '')} · Bron: ${esc(item.sourceEvent || 'n.v.t.')} · Actie: ${esc(item.nextOwner || 'Eigenaar')} ${item.followUpDate ? `(vervolg: ${esc(item.followUpDate)})` : ''}
+          </div>
+          <div class="muted" style="font-size:12px">
+            Deal: €${Number(item.dealValueEur || 0)} · Betaald: €${Number(item.paidEur || 0)} · Kost: €${Number(item.costEur || 0)}${item.lossReason ? ` · Verliesreden: ${esc(item.lossReason)}` : ''}
+          </div>
+          <div class="muted">${esc(item.note || 'Geen feedback/notitie')}</div>
         </div>
         <button type="button" class="btn-ghost" data-del-crm="${idx}">Wis</button>
       </div>
@@ -548,7 +556,15 @@ async function boot() {
       company: String(fd.get('company')).trim(),
       opportunityId: String(fd.get('opportunityId')),
       stage: String(fd.get('stage')),
-      note: String(fd.get('note')).trim(),
+      provenance: String(fd.get('provenance') || 'OWNER_FACT'),
+      sourceEvent: String(fd.get('sourceEvent') || '').trim(),
+      nextOwner: String(fd.get('nextOwner') || 'Eigenaar').trim(),
+      followUpDate: String(fd.get('followUpDate') || '').trim(),
+      dealValueEur: Math.max(0, Number(fd.get('dealValueEur') || 0)),
+      paidEur: Math.max(0, Number(fd.get('paidEur') || 0)),
+      costEur: Math.max(0, Number(fd.get('costEur') || 0)),
+      lossReason: String(fd.get('lossReason') || '').trim(),
+      note: String(fd.get('note') || '').trim(),
       createdAt: new Date().toISOString().slice(0, 10)
     });
     saveJson(CRM_KEY, state.crm);

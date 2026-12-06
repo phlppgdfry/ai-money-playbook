@@ -120,21 +120,48 @@
           <h3>Nieuwe prospect lokaal toevoegen</h3>
           <form id="crm-form" class="crm-form">
             <input name="company" type="text" placeholder="Bedrijf / contact (alleen lokaal)" required />
-            <select name="opportunityId">
-              <option value="opp-b2b-gdpr-voice-benelux">B2B GDPR AI-Receptionist</option>
-              <option value="opp-b2c-ringvalue-jewelry-id">RingValue (Creator / Partner)</option>
+            <select name="opportunityId" aria-label="Experiment">
+              <option value="opp-b2b-gdpr-voice-benelux">Exp A — Vlaamse AI-Receptionist</option>
+              <option value="opp-b2c-ringvalue-jewelry-id">Exp B — RingValue / GemID</option>
             </select>
-            <select name="stage">
-              <option value="problem-validation">2. Probleemvalidatie</option>
-              <option value="interviews">3. Klantinterviews</option>
-              <option value="demo">5. Demo / LP</option>
-              <option value="outreach-approval">6. Wacht op goedkeuring</option>
-              <option value="pilot">7. Betaalde Pilot</option>
-              <option value="retention-scale">8. Retentie / Schaal</option>
+            <select name="stage" aria-label="Pipeline-status">
+              <option value="RESEARCHED">RESEARCHED</option>
+              <option value="CONTACT READY">CONTACT READY</option>
+              <option value="APPROVED FOR CONTACT">APPROVED FOR CONTACT</option>
+              <option value="CONTACTED">CONTACTED</option>
+              <option value="REPLIED">REPLIED</option>
+              <option value="DISCOVERY BOOKED">DISCOVERY BOOKED</option>
+              <option value="DISCOVERY COMPLETED">DISCOVERY COMPLETED</option>
+              <option value="QUALIFIED">QUALIFIED</option>
+              <option value="DEMO REQUESTED">DEMO REQUESTED</option>
+              <option value="DEMO COMPLETED">DEMO COMPLETED</option>
+              <option value="PROPOSAL SENT">PROPOSAL SENT</option>
+              <option value="NEGOTIATING">NEGOTIATING</option>
+              <option value="PILOT ACCEPTED">PILOT ACCEPTED</option>
+              <option value="PAID">PAID (bevestigde betaling)</option>
+              <option value="PILOT ACTIVE">PILOT ACTIVE</option>
+              <option value="PILOT COMPLETED">PILOT COMPLETED</option>
+              <option value="LOST">LOST</option>
+              <option value="FOLLOW-UP">FOLLOW-UP</option>
             </select>
-            <input name="note" type="text" placeholder="Korte notitie (pijnpunt, bezwaar, vervolgstap)" />
+            <select name="provenance" aria-label="Databron / integriteit">
+              <option value="OWNER_FACT">Eigenaar-feit</option>
+              <option value="CONNECTOR_VERIFIED">Connector-bevestigd</option>
+              <option value="UNCONFIRMED_PAYMENT">Onbevestigde betaling</option>
+              <option value="HYPOTHESIS">Hypothese</option>
+              <option value="AI_SUGGESTION">AI-voorstel</option>
+            </select>
+            <input name="sourceEvent" type="text" placeholder="Bron / gebeurtenis (bv. 15-min call, publieke site)" />
+            <input name="nextOwner" type="text" placeholder="Eigenaar volgende actie (bv. Eigenaar)" />
+            <input name="followUpDate" type="date" aria-label="Vervolgdatum" />
+            <input name="dealValueEur" type="number" min="0" step="1" placeholder="Potentiële deal (€)" />
+            <input name="paidEur" type="number" min="0" step="1" placeholder="Werkelijk betaald (€)" />
+            <input name="costEur" type="number" min="0" step="1" placeholder="Experimentkost (€)" />
+            <input name="lossReason" type="text" placeholder="Verliesreden (indien LOST)" />
+            <input name="note" type="text" placeholder="Klantfeedback / bezwaar / vervolgstap" />
             <button type="submit" class="btn-primary">Lokaal opslaan</button>
           </form>
+          <p class="muted" style="font-size:12px;margin:8px 0"><strong>Opslagbeperking:</strong> data staat enkel in browser-<code>localStorage</code> (geen gedeelde backend). Exporteer regelmatig een JSON-backup.</p>
           <div id="crm-list" class="crm-list"></div>
         </div>
         <div class="panel">
