@@ -1,8 +1,36 @@
 {
   "section": "pipeline",
   "title": "Revenue Execution Pipeline & Offertesjablonen",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-06",
   "privacyNotice": "Publieke GitHub Pages bevatten NOOIT echte klantinformatie, e-mailadressen of telefoonnummers. Je eigen prospect-CRM wordt uitsluitend lokaal in je browser (localStorage) bewaard en kan als lokale JSON geëxporteerd worden.",
+  "storageLimitations": "Beperkingen localStorage: browsergebonden (geen gedeelde backend of automatische cloud-sync), gevoelig voor browsercache-wis. Maak na elke werksessie een JSON-backup via 'Exporteer lokale CRM (JSON)'.",
+  "crmStatuses": [
+    "RESEARCHED",
+    "CONTACT READY",
+    "APPROVED FOR CONTACT",
+    "CONTACTED",
+    "REPLIED",
+    "DISCOVERY BOOKED",
+    "DISCOVERY COMPLETED",
+    "QUALIFIED",
+    "DEMO REQUESTED",
+    "DEMO COMPLETED",
+    "PROPOSAL SENT",
+    "NEGOTIATING",
+    "PILOT ACCEPTED",
+    "PAID",
+    "PILOT ACTIVE",
+    "PILOT COMPLETED",
+    "LOST",
+    "FOLLOW-UP"
+  ],
+  "provenanceTypes": [
+    { "id": "OWNER_FACT", "label": "Eigenaar-feit (geverifieerd)" },
+    { "id": "CONNECTOR_VERIFIED", "label": "Connector-bevestigde gebeurtenis" },
+    { "id": "UNCONFIRMED_PAYMENT", "label": "Handmatige betaling (ONBEVESTIGD)" },
+    { "id": "HYPOTHESIS", "label": "Hypothese" },
+    { "id": "AI_SUGGESTION", "label": "AI-voorstel" }
+  ],
   "stages": [
     { "id": "research", "label": "1. Research", "gate": "Bewijs vastgelegd in Evidence Vault" },
     { "id": "problem-validation", "label": "2. Probleemvalidatie", "gate": "Min. 5 bevestigde pijnpunten" },

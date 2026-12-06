@@ -197,3 +197,18 @@ test('Security: safeHttpUrl blocks javascript:/data: URLs and validator catches 
   assert.ok(res.errors.some((e) => /Ongeldige JSON/.test(e)));
   fs.rmSync(tmpDir, { recursive: true, force: true });
 });
+
+test('Phase 3 CRM pipeline supports all 18 commercial statuses and 5 data-integrity provenance types', () => {
+  const pipeline = JSON.parse(fs.readFileSync(path.join(rootDir, 'data/pipeline.json'), 'utf8'));
+  const requiredStatuses = [
+    'RESEARCHED', 'CONTACT READY', 'APPROVED FOR CONTACT', 'CONTACTED', 'REPLIED',
+    'DISCOVERY BOOKED', 'DISCOVERY COMPLETED', 'QUALIFIED', 'DEMO REQUESTED',
+    'DEMO COMPLETED', 'PROPOSAL SENT', 'NEGOTIATING', 'PILOT ACCEPTED', 'PAID',
+    'PILOT ACTIVE', 'PILOT COMPLETED', 'LOST', 'FOLLOW-UP'
+  ];
+  for (const st of requiredStatuses) {
+    assert.ok(pipeline.crmStatuses.includes(st), `Ontbrekende CRM-status: ${st}`);
+  }
+  assert.equal(pipeline.provenanceTypes.length, 5);
+  assert.ok(pipeline.storageLimitations.includes('localStorage'));
+});
