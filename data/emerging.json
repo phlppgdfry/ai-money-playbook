@@ -1,7 +1,7 @@
 {
   "section": "emerging",
   "title": "Nieuwe dingen & opkomende kansen",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-07",
   "items": [
     {
       "id": "outcome-based-pricing",
@@ -76,6 +76,28 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "money-leak-detector-gemiste-oproepen-loodgieters",
+      "title": "Directe omzetlekkage door gemiste telefoonoproepen in de lokale dienstverlening",
+      "stage": "Vroeg",
+      "horizon": "2026",
+      "summary": "Lokale dienstverleners zoals loodgieters en elektriciens verliezen direct omzet doordat inkomende telefoontjes tijdens werkzaamheden niet worden beantwoord en potentiële klanten direct doorbellen naar de concurrent.",
+      "whyNow": "Standaard doorschakeldiensten en traditionele voicemail missen de context en converteren niet; AI-spraakoplossingen kunnen direct contextueel opnemen en afspraken inplannen.",
+      "example": "Een servicebedrijf mist maandelijks een onbekend aantal telefoontjes tijdens veldwerk, wat leidt tot direct leeglopende pijplijnen ondanks voldoende marktvraag.",
+      "addedAt": "2026-12-07",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "money-leak-detector-handmatige-dossiercontrole",
+      "title": "Tijdslekkage bij handmatige dossiercontrole en KYC-checks in de zakelijke dienstverlening",
+      "stage": "Vroeg",
+      "horizon": "2026",
+      "summary": "Compliance- en administratiekantoren besteden uren aan het handmatig vergelijken van documenten en gegevens in dossiers, wat leidt tot hoge loonkosten per cliënt onboarding.",
+      "whyNow": "Regelgeving en administratieve lasten nemen toe, terwijl generatieve AI-tools sneller en accurater afwijkingen en ontbrekende documenten in ongestructureerde dossiers identificeren dan menselijke controle.",
+      "example": "Medewerkers controleren handmatig identiteitsbewijzen en uittreksels, terwijl geautomatiseerde documentverwerking dit direct bij binnenkomst kan valideren.",
+      "addedAt": "2026-12-07",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

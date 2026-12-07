@@ -1,7 +1,7 @@
 {
   "section": "actions",
   "title": "Concrete acties & playbooks",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-07",
   "items": [
     {
       "id": "playbook-appstore-cal-ai",
@@ -164,6 +164,34 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "item-saas-builder-01",
+      "title": "Van handmatige AI-implementaties naar gestandaardiseerde horeca-voorraad SaaS",
+      "track": "Spoor 7: Horeca & Retail AI Transities",
+      "timeToFirstEuro": "3-4 weken",
+      "riskLevel": "Medium",
+      "fitReason": "Lokale horeca in BE/NL kampt met inkoop- en verspillingsefficiëntie; start als handmatige adviesdienst en strip de complexiteit tot een herbruikbare micro-SaaS.",
+      "steps": [
+        {
+          "id": "step-1",
+          "text": "Selecteer 3 lokale horeca-ondernemers voor een betaalde handmatige pilot voor voorraadvoorspelling."
+        },
+        {
+          "id": "step-2",
+          "text": "Documenteer alle handmatige data-invoer en patronen tijdens de pilot om de core workflow te identificeren."
+        },
+        {
+          "id": "step-3",
+          "text": "Bouw een eenvoudige, afgeschermde webinterface die de handmatige berekeningen automatiseert voor de pilotklanten."
+        },
+        {
+          "id": "step-4",
+          "text": "Schakel om naar een maandelijks SaaS-abonnement zodra de software stabiel functioneert zonder dagelijkse handmatige interventie."
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

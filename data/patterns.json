@@ -1,7 +1,7 @@
 {
   "section": "patterns",
   "title": "Patronen achter het succes",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-07",
   "items": [
     {
       "id": "distribution-beats-code",
@@ -109,6 +109,26 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "portfolio-allocation-rule-focus-1-2",
+      "title": "Stricte kapitaalallocatie op maximaal twee actieve sporen",
+      "category": "Portfolio Learning & Capital Allocation",
+      "summary": "Beperk actieve resource-inzet tot maximaal één à twee gevalideerde projecten tegelijk om versnippering van kapitaal en ontwikkelingsuren te voorkomen.",
+      "mechanism": "Door kapitaal en tijd te concentreren op de best presterende experimenten uit de portfolio, wordt de 'time-to-market' voor cruciale iteraties verkort.",
+      "evidence": "Niet geverifieerd via live bronnen; betreft een interne strategische analyse voor kapitaalbescherming.",
+      "evidenceLevel": "HYPOTHESIS",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "portfolio-kill-switch-retention",
+      "title": "Harde stopcriteria op basis van vroege retentiedata",
+      "category": "Portfolio Learning & Capital Allocation",
+      "summary": "Stel vooraf onverbiddelijke drempels vast voor retentie en gebruiksactiviteit; bij uitblijven daarvan wordt verdere kapitaaltoewijzing direct bevroren.",
+      "mechanism": "Voorkomt dat sunk costs en optimisme de financiering van onderpresterende AI-experimenten onnodig rekken.",
+      "evidence": "Geen externe verificatie mogelijk; gebaseerd op nuchtere risico-analytische principes.",
+      "evidenceLevel": "HYPOTHESIS",
+      "addedAt": "2026-12-07"
     }
   ]
 }

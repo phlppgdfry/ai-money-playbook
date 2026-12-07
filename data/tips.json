@@ -1,7 +1,7 @@
 {
   "section": "tips",
   "title": "Tips & tricks uit de praktijk",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-07",
   "items": [
     {
       "id": "tip-hard-paywall-5x",
@@ -96,6 +96,33 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "b2b-sales-01",
+      "category": "Customer Acquisition & Sales Strategist",
+      "title": "Vervang generieke outreach door inhoudelijke discussies over AI-distributie",
+      "detail": "Gebruik actieve marktvraagstukken over AI-contentdistributie als breekijzer voor B2B-gesprekken in plaats van traditionele koude verkoopmailings.",
+      "impact": "Middel",
+      "addedAt": "2026-12-07",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "pricing-unit-economics-01",
+      "category": "Pricing & Margins",
+      "title": "API-kostenbescherming door getierde token-limieten",
+      "detail": "Beveilig marges op zware AI-modellen door strikte limieten te koppelen aan abonnementslagen, gebaseerd op theoretische gebruiksscenario's.",
+      "impact": "Hoog",
+      "addedAt": "2026-12-07",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "pricing-unit-economics-02",
+      "category": "Web-to-App Funnels",
+      "title": "Marge-optimalisatie via directe web-billing",
+      "detail": "Omzeil traditionele app-store commissies voor desktop- en webgebruikers om operationele marges te beschermen bij schaling.",
+      "impact": "Middel",
+      "addedAt": "2026-12-07",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }
