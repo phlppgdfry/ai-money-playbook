@@ -1,8 +1,54 @@
 {
   "section": "agent-telemetry",
   "title": "Agent Activity, Costs & Reliability",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-07",
   "runs": [
+    {
+      "id": "run-mxdq639b",
+      "date": "2026-12-07",
+      "week": "2026-W50",
+      "provider": "gemini",
+      "liveResearchPoolsUsed": 2,
+      "totalPools": 4,
+      "pools": [
+        {
+          "pool": "b2b-vertical-eu",
+          "live": false,
+          "source": "none"
+        },
+        {
+          "pool": "consumer-apps",
+          "live": true,
+          "source": "apple-itunes-public"
+        },
+        {
+          "pool": "distribution-deals",
+          "live": true,
+          "source": "hn-algolia-public"
+        },
+        {
+          "pool": "monetization-risks",
+          "live": false,
+          "source": "none"
+        }
+      ],
+      "quarantined": [
+        {
+          "agent": "regulation-deadline-scout",
+          "id": "e-facturatie-nederland-b2b-peppol",
+          "reasons": [
+            "bijna-duplicaat van 'peppol-efacturatie-b2b-verplichting'"
+          ]
+        }
+      ],
+      "quotaExhausted": false,
+      "enginesExecuted": 12,
+      "itemsAdded": 17,
+      "costCapReached": false,
+      "failures": [],
+      "estimatedCostUsd": 0.0149,
+      "durationMs": 56823
+    },
     {
       "id": "run-mwwu8heq",
       "date": "2026-11-26",

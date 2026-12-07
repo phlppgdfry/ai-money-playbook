@@ -1,7 +1,7 @@
 {
   "section": "earners",
   "title": "Wie echt geld verdient met AI",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-07",
   "items": [
     {
       "id": "danny-postma-headshotpro",
@@ -192,6 +192,46 @@
       "keyLesson": "Geverifieerde transparantie (zoals TrustMRR) is zelf een sterk marketingkanaal geworden in een markt vol neppe screenshots.",
       "sourceUrl": "https://trustmrr.com",
       "addedAt": "2026-11-21"
+    },
+    {
+      "id": "lensscan-identifier",
+      "name": "Lens Scan Ontwikkelaar",
+      "teamSize": "Onbekend",
+      "teamType": "small-team",
+      "product": "Lens Scan: Identify Anything",
+      "category": "Mobiele AI-scanners",
+      "reportedRevenue": "Niet bekendgemaakt",
+      "monthlyUsdEstimate": 0,
+      "revenueModel": "In-app aankopen / abonnement",
+      "marginNote": "Geen harde marges bekend; standaard App Store commissies van toepassing.",
+      "distributionChannel": "Apple App Store",
+      "verification": "schatting",
+      "verificationNote": "Hoge reviewtelling (21179 reviews) wijst op actieve marktvraag, maar exacte omzetcijfers ontbreken.",
+      "howItWorks": "Gebruikt computervisie en AI om objecten, planten, insecten en munten te identificeren via de smartphonecamera.",
+      "keyLesson": "Visuele herkenningstools voor specifieke niche-vragen genereren aanzienlijke download- en reviewvolumes in de App Store.",
+      "sourceUrl": "https://apps.apple.com/us/app/lens-scan-identify-anything/id6560107458?uo=4",
+      "evidenceLevel": "ESTIMATE",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "coinidentifier-ai",
+      "name": "Coin Identifier Ontwikkelaar",
+      "teamSize": "Onbekend",
+      "teamType": "small-team",
+      "product": "Coin Identifier & AI Scanner",
+      "category": "Niche AI Objectherkenning",
+      "reportedRevenue": "Niet bekendgemaakt",
+      "monthlyUsdEstimate": 0,
+      "revenueModel": "In-app abonnementen",
+      "marginNote": "Geen financiële gegevens beschikbaar in openbare bronnen.",
+      "distributionChannel": "Apple App Store",
+      "verification": "schatting",
+      "verificationNote": "App Store toont 4486 reviews met een score van 4.4, wat duidt op consistente gebruikersinteresse.",
+      "howItWorks": "Biedt gerichte AI-herkenning specifiek voor munten uit diverse landen en tijdperken middels een foto.",
+      "keyLesson": "Hyper-specifieke verzamelaarsmarkt (zoals munten) trekt bereidheid tot betalen aan via gerichte mobiele utility-apps.",
+      "sourceUrl": "https://apps.apple.com/us/app/coin-identifier-ai-scanner/id6737041776?uo=4",
+      "evidenceLevel": "ESTIMATE",
+      "addedAt": "2026-12-07"
     }
   ]
 }

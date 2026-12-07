@@ -1,7 +1,7 @@
 {
   "section": "niches",
   "title": "App Store Niches (Live Appfigures Data)",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-07",
   "portfolioContext": [
     {
       "name": "Hand Mirror: HD, Light & Zoom",
@@ -134,6 +134,46 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "ai-multicategory-object-taxator-error-feedback",
+      "title": "AI Universele Taxator & Object-ID met Correctie-Feedback",
+      "platform": "iOS",
+      "synergy": "Geen directe synergie",
+      "opportunityScore": 72,
+      "primaryKeywords": [
+        "object identifier",
+        "ai scanner",
+        "foutcorrectie",
+        "taxatie"
+      ],
+      "appfiguresBenchmark": "Geen Appfigures-data: deze cloud-engine heeft geen toegang tot Appfigures. Eventuele reviewklachten zijn niet geteld of geverifieerd (HYPOTHESIS).",
+      "competitivenessNote": "Bestaande universele scanner-apps schieten tekort in nauwkeurigheid bij obscure objecten en missen een snelle feedbackloop om foutieve AI-identificaties direct te corrigeren.",
+      "competitorWeakness": "Generieke resultaten zonder diepgaande context en frustratie bij foutieve herkenning doordat handmatige correctie ontbreekt.",
+      "mvpConcept": "Een snelle scanner-app die objecten herkent en de gebruiker direct een lichte correctiestap laat invoeren om het lokale AI-model te verfijnen voor taxatie of identificatie.",
+      "monetization": "Freemium met abonnementsmodel voor onbeperkte geavanceerde taxaties.",
+      "addedAt": "2026-12-07",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "ai-rare-coin-authenticator-and-variant-scanner",
+      "title": "AI Zeldzame Munt- en Variantscanner met Echte Waarde-Inschatting",
+      "platform": "iOS",
+      "synergy": "Geen directe synergie",
+      "opportunityScore": 68,
+      "primaryKeywords": [
+        "coin identifier",
+        "munt scanner",
+        "waarde taxatie",
+        "numismatiek"
+      ],
+      "appfiguresBenchmark": "Geen Appfigures-data: deze cloud-engine heeft geen toegang tot Appfigures. Eventuele reviewklachten zijn niet geteld of geverifieerd (HYPOTHESIS).",
+      "competitivenessNote": "Veel muntscanner-apps claimen waardevolle objecten te herkennen, maar leveren oppervlakkige data zonder rekening te houden met zeldzame pers- en jaargangvarianten.",
+      "competitorWeakness": "Onbetrouwbare prijsindicaties en het ontbreken van specifieke numismatische kenmerken in de visuele scan.",
+      "mvpConcept": "Een gerichte AI-muntentherkenner die macrofoto's analyseert op stempelvariëteiten, slijtagegraad en actuele marktvergelijkingen.",
+      "monetization": "In-app aankopen per gedetailleerd taxatierapport of maandelijks pro-abonnement.",
+      "addedAt": "2026-12-07",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

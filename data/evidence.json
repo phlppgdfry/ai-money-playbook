@@ -1,7 +1,7 @@
 {
   "section": "evidence",
   "title": "Evidence Vault & Source Quality Audit",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-07",
   "items": [
     {
       "id": "ev-appfigures-coinio",
@@ -112,6 +112,30 @@
       "summary": "Lokale AI-bureaus rekenen €1.500–4.000 opstart + €500–1.200/mnd of bundelen in €299–750/mnd pakketten. US-tools botsen in Europa op dialecten, lokale agenda/ERP-koppelingen en ontbrekende EU-DPA's.",
       "caveat": "Lokale Belgische/Nederlandse sluitingsratio moet met echte prospectgesprekken gevalideerd worden (nog 0 eigen gesprekken gevoerd).",
       "url": "https://vapi.ai"
+    },
+    {
+      "id": "audit-item-01",
+      "title": "Evaluatie Voice AI Agency-modellen onder EU AI Act",
+      "status": "UNVERIFIED",
+      "sourceType": "document",
+      "observedAt": "2026-12-07",
+      "uncertainty": "hoog",
+      "summary": "Analyse van de juridische kaders voor verticale voice AI toepassingen binnen de Europese markt.",
+      "caveat": "Geen live bron beschikbaar; uitsluitend gebaseerd op theoretische interpretatie van regelgeving zonder harde omzetcijfers.",
+      "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R1689",
+      "evidenceLevel": "UNVERIFIED"
+    },
+    {
+      "id": "audit-item-02",
+      "title": "Kritische blik op abonnementsmodellen in AI-tools",
+      "status": "UNVERIFIED",
+      "sourceType": "document",
+      "observedAt": "2026-12-07",
+      "uncertainty": "hoog",
+      "summary": "Onderzoek naar de houdbaarheid van terugkerende inkomstenstromen voor kleinschalige AI-softwareprojecten.",
+      "caveat": "Hypothetische inschatting; ontbeert actuele marktdata en geverifieerde benchmarks.",
+      "url": "https://eur-lex.europa.eu/",
+      "evidenceLevel": "UNVERIFIED"
     }
   ]
 }

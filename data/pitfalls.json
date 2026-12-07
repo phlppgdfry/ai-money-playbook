@@ -1,7 +1,7 @@
 {
   "section": "pitfalls",
   "title": "Valkuilen & anti-patronen",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-07",
   "items": [
     {
       "id": "ai-app-retention-paradox",
@@ -87,6 +87,26 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "engine-10-ai-feature-trap",
+      "title": "De AI-feature-als-product valkuil",
+      "severity": "hoog",
+      "myth": "Een unieke AI-functionaliteit toevoegen aan een bestaande workflow is voldoende voor duurzame product-market fit.",
+      "reality": "Zonder live bron of harde marktdata blijft het risico bestaan dat platformhouders zoals OpenAI of Apple de functionaliteit binnen enkele weken gratis integreren.",
+      "instead": "Focus op unieke, eigendomsgerichte data en workflows waar de grote spelers niet direct bij kunnen komen, in plaats van te leunen op externe API-features.",
+      "addedAt": "2026-12-07",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "engine-10-premature-scaling-costs",
+      "title": "Het blind opschalen van inference-kosten",
+      "severity": "hoog",
+      "myth": "Je kunt de server- en API-kosten voor zware AI-modellen wel optimaliseren zodra de gebruikers binnenstromen.",
+      "reality": "Zonder strenge budgetlimieten en unit-economics analyses vliegen de kosten per actieve gebruiker direct uit de bocht bij vroege groei.",
+      "instead": "Bereken vooraf per gebruiker de maximale API- en infrastructuurkosten en hanteer een keiharde kill-switch zodra de marge negatief wordt.",
+      "addedAt": "2026-12-07",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

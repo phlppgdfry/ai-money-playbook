@@ -1,7 +1,7 @@
 {
   "section": "blindspots",
   "title": "Dingen die we vaak vergeten (Blinde vlekken)",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-07",
   "items": [
     {
       "id": "bs-gdpr-eu-ai-act",
@@ -82,6 +82,16 @@
       "evidenceLevel": "VERIFIED",
       "verificationNote": "Startdatum 1/1/2026 en de Peppol-route volgens de Europese Commissie (Digital Building Blocks) en einvoice.belgium.be, gecontroleerd op 2026-11-26. De bewering over \"Benelux\" en \"Europese standaarden\" uit de engine-output is gecorrigeerd.",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "eu-ai-act-high-risk-classificatie",
+      "area": "Regulation & Deadline Scout",
+      "title": "Kwalificatiecriteria voor hoogrisico AI-systemen onder de EU AI Act",
+      "risk": "AI-toepassingen die ingezet worden in kwetsbare sectoren zoals HR, kredietverstrekking of onderwijs kunnen onbedoeld onder de strengste categorie van de EU AI Act vallen, wat leidt tot zware compliance-kosten.",
+      "action": "Voer een juridische impactanalyse uit op je core-algoritmen en AI-modellen om te verifiëren of jouw software buiten de strikte 'high-risk' definities van de EU AI Act blijft.",
+      "sourceUrl": "https://eur-lex.europa.eu",
+      "evidenceLevel": "HYPOTHESIS",
+      "addedAt": "2026-12-07"
     }
   ]
 }
