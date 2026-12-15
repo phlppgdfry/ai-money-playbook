@@ -1,7 +1,7 @@
 {
   "section": "tips",
   "title": "Tips & tricks uit de praktijk",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-15",
   "items": [
     {
       "id": "tip-hard-paywall-5x",
@@ -96,6 +96,24 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "item-cs-001",
+      "category": "Customer Acquisition & Sales Strategist",
+      "title": "Distributiestrategie heroverwegen nu AI-contentcreatie gratis is",
+      "detail": "Nu AI het genereren van content en software bijna gratis maakt, verschuift de bottleneck volledig naar distributie en het opbouwen van directe relaties in plaats van volumegerichte acquisitie.",
+      "impact": "Hoog",
+      "addedAt": "2026-12-15",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "pricing-unit-econ-02",
+      "category": "Pricing & Unit Economics",
+      "title": "Web-to-app marges optimaliseren ter vermijding vanstore-commissies",
+      "detail": "Het verleggen van de betaalflow naar het web wordt vaak genoemd als middel om marge te behouden, hoewel conversiepercentages per niche sterk uiteenlopen en omzichtige testing vereisen.",
+      "impact": "Middel",
+      "addedAt": "2026-12-15",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

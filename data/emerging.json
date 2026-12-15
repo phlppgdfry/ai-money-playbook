@@ -1,7 +1,7 @@
 {
   "section": "emerging",
   "title": "Nieuwe dingen & opkomende kansen",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-15",
   "items": [
     {
       "id": "outcome-based-pricing",
@@ -76,6 +76,28 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "gemiste-oproepen-lokale-dienstverlening",
+      "title": "Directe omzetderving door gemiste telefoongesprekken bij lokale dienstverleners",
+      "stage": "Vroeg",
+      "horizon": "Huidig",
+      "summary": "Lokale bedrijven zoals loodgieters, elektriciens en tandartsen verliezen structureel potentiële opdrachten doordat telefoontjes tijdens werkzaamheden onbeantwoord blijven.",
+      "whyNow": "Consumenten haken direct af bij een gemiste oproep en bellen de concurrent; traditionele antwoorddiensten zijn traag en missen integratie met directe agendaplanning.",
+      "example": "Een servicebedrijf dat door handmatige bereikbaarheid dagelijks potentiële spoedklussen misloopt.",
+      "addedAt": "2026-12-15",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "handmatige-dossiercontrole-zorg-en-welzijn",
+      "title": "Tijdslekkage bij handmatige dossiercontrole en declaratieverwerking in de zorg",
+      "stage": "Vroeg",
+      "horizon": "Huidig",
+      "summary": "Administratief personeel besteedt uren aan het controleren van zorgdossiers op conformiteit voordat declaraties naar zorgverzekeraars of instanties gaan.",
+      "whyNow": "Regelgeving verandert continu en bestaande EPD-systemen bieden onvoldoende proactieve foutdetectie, wat leidt tot vertraagde uitbetalingen en hoge loonkosten.",
+      "example": "Zorginstellingen die handmatig declaraties nalopen en vastlopen op administratieve doorlooptijden.",
+      "addedAt": "2026-12-15",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

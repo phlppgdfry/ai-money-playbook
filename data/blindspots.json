@@ -1,7 +1,7 @@
 {
   "section": "blindspots",
   "title": "Dingen die we vaak vergeten (Blinde vlekken)",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-15",
   "items": [
     {
       "id": "bs-gdpr-eu-ai-act",
@@ -82,6 +82,26 @@
       "evidenceLevel": "VERIFIED",
       "verificationNote": "Startdatum 1/1/2026 en de Peppol-route volgens de Europese Commissie (Digital Building Blocks) en einvoice.belgium.be, gecontroleerd op 2026-11-26. De bewering over \"Benelux\" en \"Europese standaarden\" uit de engine-output is gecorrigeerd.",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "eu-ai-act-prohibited-practices-risks",
+      "area": "Regulation & Compliance",
+      "title": "Verbod op specifieke AI-praktijken onder EU AI Act Artikel 5",
+      "risk": "Boetes en directe verboden bij het inzetten van AI-systemen die manipulatie, uitbuiting van kwetsbaarheden of social scoring toepassen, wat funest is voor de continuïteit van de SaaS-startup.",
+      "action": "Voer een interne compliance-audit uit op alle gebruikte machine learning-modellen en prompt-architecturen om te verifiëren dat geen van de functionaliteiten onder de verboden categorieën van Artikel 5 valt.",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R1689",
+      "evidenceLevel": "HYPOTHESIS",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "gdpr-automated-decision-making-art22",
+      "area": "Privacy & Data Protection",
+      "title": "Strenge AVG-eisen rond geautomatiseerde besluitvorming (Artikel 22)",
+      "risk": "Juridische claims en schadevergoedingen wanneer AI-gestuurde tools volledig geautomatiseerde beslissingen nemen met rechtsgevolgen voor gebruikers zonder menselijke tussenkomst of expliciete toestemming.",
+      "action": "Bouw een 'human-in-the-loop'-mechanisme in voor elke kritische output of beslissing die de app genereert voor eindgebruikers in de Benelux.",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32016R0679",
+      "evidenceLevel": "HYPOTHESIS",
+      "addedAt": "2026-12-15"
     }
   ]
 }

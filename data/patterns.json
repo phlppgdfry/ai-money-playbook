@@ -1,7 +1,7 @@
 {
   "section": "patterns",
   "title": "Patronen achter het succes",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-15",
   "items": [
     {
       "id": "distribution-beats-code",
@@ -109,6 +109,26 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "portfolio-rule-hard-cap",
+      "title": "Hard kapitaalplafond op maximaal twee gelijktijdige experimenten",
+      "category": "Portfolio Learning & Capital Allocation",
+      "summary": "Voorkom resource-fragmentatie door budget en ontwikkelcapaciteit uitsluitend te concentreren op maximaal twee actieve validatiesporen.",
+      "mechanism": "Door kapitaal en focus te scherp te begrenzen, dwing je harde keuzes af en voorkom je dat verliesgevende of trage experimenten middelen onttrekken aan kansrijke sporen.",
+      "evidence": "Hypothese gebaseerd op operationele portefeuillestrategie; zonder live data is empirische verificatie niet mogelijk.",
+      "evidenceLevel": "HYPOTHESIS",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "portfolio-synergy-reinvestment",
+      "title": "Herinvestering van operationele lessen uit B2C naar B2B-pilots",
+      "category": "Portfolio Learning & Capital Allocation",
+      "summary": "Gebruik validatiedata en technische componenten uit kleinere consumentenapps (zoals Hand Mirror of RingSizer) direct als fundament voor risicoarme B2B-proposities.",
+      "mechanism": "Door bewezen modules uit eerdere experimenten her te gebruiken voor zakelijke toepassingen, minimaliseer je de initiële kapitaaluitgaven en verkort je de time-to-market.",
+      "evidence": "Analytisch model voor kapitaal- en tijdsallocatie; vereist verdere toetsing in de praktijk.",
+      "evidenceLevel": "HYPOTHESIS",
+      "addedAt": "2026-12-15"
     }
   ]
 }
