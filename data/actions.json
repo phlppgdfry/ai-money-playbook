@@ -1,7 +1,7 @@
 {
   "section": "actions",
   "title": "Concrete acties & playbooks",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-15",
   "items": [
     {
       "id": "playbook-appstore-cal-ai",
@@ -164,6 +164,34 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "agency-saas-item-7",
+      "title": "Van handmatige SEO-audits naar geautomatiseerde lokale SEO-SaaS",
+      "track": "Spoor 7: Lokale SEO-optimalisatie voor MKB",
+      "timeToFirstEuro": "4 weken",
+      "riskLevel": "Gemiddeld",
+      "fitReason": "Veel Nederlandse en Belgische marketingbureaus voeren handmatig lokale SEO-audits uit voor MKB-bedrijven; dit proces leent zich uitstekend voor automatisering naar een terugkerend SaaS-abonnement.",
+      "steps": [
+        {
+          "id": "step-1",
+          "text": "Definieer een vaste set van 3 terugkerende handmatige audit-handelingen voor lokale bedrijven."
+        },
+        {
+          "id": "step-2",
+          "text": "Verkoop deze handeling als een betaalde pilot van 500 euro aan drie bestaande lokale klanten."
+        },
+        {
+          "id": "step-3",
+          "text": "Bouw een eenvoudige webinterface rondom de API-scripts om de rapportages automatisch te genereren."
+        },
+        {
+          "id": "step-4",
+          "text": "Zet de pilotklanten over op een maandelijks SaaS-abonnement voor doorlopende monitoring."
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

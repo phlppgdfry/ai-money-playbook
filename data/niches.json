@@ -1,7 +1,7 @@
 {
   "section": "niches",
   "title": "App Store Niches (Live Appfigures Data)",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-15",
   "portfolioContext": [
     {
       "name": "Hand Mirror: HD, Light & Zoom",
@@ -134,6 +134,46 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "item-ccm-01",
+      "title": "AI Maat- & Pasvorm-Assistent voor RingSizer",
+      "platform": "iOS",
+      "synergy": "RingSizer",
+      "opportunityScore": 65,
+      "primaryKeywords": [
+        "ring sizer",
+        "pasvorm",
+        "AI object scanner",
+        "juwelen"
+      ],
+      "appfiguresBenchmark": "Geen Appfigures-data: deze cloud-engine heeft geen toegang tot Appfigures. Eventuele reviewklachten zijn niet geteld of geverifieerd (HYPOTHESIS).",
+      "competitivenessNote": "Bestaande apps richten zich vaak breed op objectherkenning zoals munten en sieraden, maar missen een specifieke, feilloze calibratie voor ringmaten.",
+      "competitorWeakness": "Generieke scanner-apps zoals LensAI en EveryScan identificeren wel sieraden of munten, maar bieden geen specifieke workflow voor nauwkeurige ringmaatbepaling op basis van referentieobjecten.",
+      "mvpConcept": "Een gerichte module binnen RingSizer die de camera gebruikt in combinatie met een standaard betaalpas als referentie om direct de exacte ringmaat te berekenen zonder meetfouten.",
+      "monetization": "In-app aankoop voor een definitief maatcertificaat of een eenmalige proefscan.",
+      "addedAt": "2026-12-15",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "item-ccm-02",
+      "title": "AI Spiegel-Kwaliteitscheck voor Hand Mirror",
+      "platform": "macOS",
+      "synergy": "Hand Mirror",
+      "opportunityScore": 60,
+      "primaryKeywords": [
+        "hand mirror",
+        "webcam check",
+        "lichtinval",
+        "snelle spiegel"
+      ],
+      "appfiguresBenchmark": "Geen Appfigures-data: deze cloud-engine heeft geen toegang tot Appfigures. Eventuele reviewklachten zijn niet geteld of geverifieerd (HYPOTHESIS).",
+      "competitivenessNote": "Huidige tools zijn te zwaar en focussen op uitgebreide meeting-prep, terwijl gebruikers van snelle spiegel-apps direct visuele feedback willen.",
+      "competitorWeakness": "Veel algemene scan- en camera-apps starten traag op en missen de directheid die gebruikers verwachten van een snelle statuscheck vóór een videogesprek.",
+      "mvpConcept": "Een lichte uitbreiding voor Hand Mirror die direct bij het openen van de camera een snelle AI-analyse uitvoert op belichting en lensnetheid.",
+      "monetization": "Freemium met geavanceerde belichtingsfilters als Pro-upgrade.",
+      "addedAt": "2026-12-15",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

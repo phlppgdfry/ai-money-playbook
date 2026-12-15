@@ -1,7 +1,7 @@
 {
   "section": "evidence",
   "title": "Evidence Vault & Source Quality Audit",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-15",
   "items": [
     {
       "id": "ev-appfigures-coinio",
@@ -112,6 +112,30 @@
       "summary": "Lokale AI-bureaus rekenen €1.500–4.000 opstart + €500–1.200/mnd of bundelen in €299–750/mnd pakketten. US-tools botsen in Europa op dialecten, lokale agenda/ERP-koppelingen en ontbrekende EU-DPA's.",
       "caveat": "Lokale Belgische/Nederlandse sluitingsratio moet met echte prospectgesprekken gevalideerd worden (nog 0 eigen gesprekken gevoerd).",
       "url": "https://vapi.ai"
+    },
+    {
+      "id": "item-2026-12-15-01",
+      "title": "Analyse AI Monetisatie Modellen in App Stores",
+      "status": "UNVERIFIED",
+      "sourceType": "analyse",
+      "observedAt": "2026-12-15",
+      "uncertainty": "hoog",
+      "summary": "Kritische blik op abonnementsstructuren voor AI-apps zonder harde omzetdata.",
+      "caveat": "Geen live webbron beschikbaar; uitsluitend gebaseerd op theoretische marktobservatie.",
+      "url": "https://eur-lex.europa.eu",
+      "evidenceLevel": "UNVERIFIED"
+    },
+    {
+      "id": "item-2026-12-15-02",
+      "title": "Compliance Risico's van Generatieve AI in de EU",
+      "status": "UNVERIFIED",
+      "sourceType": "juridische analyse",
+      "observedAt": "2026-12-15",
+      "uncertainty": "middel",
+      "summary": "Onderzoek naar de toepassing van transparantieverplichtingen voor AI-gegenereerde content.",
+      "caveat": "Verificatie vereist actuele juridische toetsing per lidstaat.",
+      "url": "https://eur-lex.europa.eu",
+      "evidenceLevel": "UNVERIFIED"
     }
   ]
 }

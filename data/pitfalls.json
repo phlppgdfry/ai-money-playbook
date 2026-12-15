@@ -1,7 +1,7 @@
 {
   "section": "pitfalls",
   "title": "Valkuilen & anti-patronen",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-15",
   "items": [
     {
       "id": "ai-app-retention-paradox",
@@ -87,6 +87,16 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "item-kill-criteria-01",
+      "title": "Het eindeloos opschuiven van de lanceringsdatum onder het mom van 'kwaliteit'",
+      "severity": "hoog",
+      "myth": "Als we de AI-functies nog net iets slimmer maken, lost de marktacceptatie zichzelf op.",
+      "reality": "Zonder externe marktdruk en keiharde deadlines verdwijnt budget in een bodemloze put van oneindige iteratie.",
+      "instead": "Stel een niet-onderhandelbare kill-datum in: als er op dag 90 geen actieve betalende gebruikers zijn, stopt het project direct.",
+      "addedAt": "2026-12-15",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }
