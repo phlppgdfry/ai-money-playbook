@@ -1,7 +1,7 @@
 {
   "section": "patterns",
   "title": "Patronen achter het succes",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-21",
   "items": [
     {
       "id": "distribution-beats-code",
@@ -109,6 +109,36 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "hn-ask-hn-ai-distribution-shift-2026",
+      "title": "Distributieverschuiving door marginale kostenreductie van AI-creatie",
+      "category": "Distribution Arbitrage Analyst",
+      "summary": "Discussie op Hacker News over hoe distributie het primaire knelpunt wordt nu AI het genereren van content en software vrijwel kosteloos maakt.",
+      "mechanism": "Omdat de productiekosten van code en content naar nul dalen, verschuift de concurrentiekracht volledig van 'bouwen' naar 'distributie'. Wie als eerste toegang heeft tot effectieve kanalen wint, ongeacht de intrinsieke complexiteit van het product.",
+      "evidence": "Gezien op Hacker News onder item 47112916; hoewel de technische discussie nog pril is, illustreert het de bredere marktzorgen over verzadiging van AI-tools.",
+      "addedAt": "2026-12-21",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "item-portfolio-01",
+      "title": "Kapitaalallocatie op basis van retentiedrempels",
+      "category": "Portfolio Learning & Capital Allocation",
+      "summary": "Strikt toewijzen van budget en development-tijd aan maximaal twee sporen die bewezen retentie vertonen, om versnippering van middelen te voorkomen.",
+      "mechanism": "Door vooraf harde drempels te stellen voor retentiecijfers wordt kapitaal pas vrijgegeven na validatie, wat ineffecief gokwerk voorkomt.",
+      "evidence": "Interne portfolio-evaluatie; status: HYPOTHESIS zonder live bronverificatie.",
+      "addedAt": "2026-12-21",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "item-portfolio-02",
+      "title": "Tijdsbox-arbitrage voor experimentele AI-features",
+      "category": "Portfolio Learning & Capital Allocation",
+      "summary": "Het beperken van experimentele ontwikkeling tot strakke tijdsblokken van maximaal twee weken om sneller te pivots of projecten stop te zetten.",
+      "mechanism": "Door timeboxing te combineren met snelle feedbackloop wordt sunk cost fallacy geminimaliseerd en kapitaal efficiënt doorgeschoven naar renderende sporen.",
+      "evidence": "Operationele analyse; status: UNVERIFIED zonder externe live databron.",
+      "addedAt": "2026-12-21",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

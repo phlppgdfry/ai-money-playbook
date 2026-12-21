@@ -1,7 +1,7 @@
 {
   "section": "emerging",
   "title": "Nieuwe dingen & opkomende kansen",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-21",
   "items": [
     {
       "id": "outcome-based-pricing",
@@ -76,6 +76,28 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "gemiste-oproepen-lokale-dienstverlening",
+      "title": "Gemiste klantoproepen en trage terugbelcyclus bij lokale dienstverleners",
+      "stage": "Groeiend",
+      "horizon": "2026-2027",
+      "summary": "Lokale bedrijven zoals loodgieters, aannemers en schoonheidssalons verliezen directe omzet doordat telefoontjes tijdens werkzaamheden onbeantwoord blijven en leads niet direct worden opgevolgd.",
+      "whyNow": "Consumenten verwachten directe respons; wie na een gemiste oproep niet binnen enkele minuten reageert, kiest direct voor de concurrent.",
+      "example": "Een potentiële klant belt voor een spoedreparatie, krijgt geen gehoor en belt de volgende optie in Google Maps.",
+      "addedAt": "2026-12-21",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "handmatige-dossiercontrole-zorg-en-welzijn",
+      "title": "Handmatige dossier- en declaratiecontrole in de paramedische sector",
+      "stage": "Vroeg",
+      "horizon": "2026-2028",
+      "summary": "Praktijken verliezen maandelijks factureerbare uren en lopen inkomsten mis door foutieve of vertraagde handmatige controle van zorgdossiers en declaratieregels.",
+      "whyNow": "Complexe en wijzigende regelingen zorgen voor een hoge administratieve druk en structurele omzetlekkage door afgewezen declaraties.",
+      "example": "Een praktijkhouder komt er pas achteraf achter dat behandelingen niet volledig of verkeerd zijn gecodeerd voor de zorgverzekeraar.",
+      "addedAt": "2026-12-21",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

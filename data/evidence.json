@@ -1,7 +1,7 @@
 {
   "section": "evidence",
   "title": "Evidence Vault & Source Quality Audit",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-21",
   "items": [
     {
       "id": "ev-appfigures-coinio",
@@ -112,6 +112,30 @@
       "summary": "Lokale AI-bureaus rekenen €1.500–4.000 opstart + €500–1.200/mnd of bundelen in €299–750/mnd pakketten. US-tools botsen in Europa op dialecten, lokale agenda/ERP-koppelingen en ontbrekende EU-DPA's.",
       "caveat": "Lokale Belgische/Nederlandse sluitingsratio moet met echte prospectgesprekken gevalideerd worden (nog 0 eigen gesprekken gevoerd).",
       "url": "https://vapi.ai"
+    },
+    {
+      "id": "audit-item-001",
+      "title": "Evaluatie AI-monetisatiestrategieën zonder live validatie",
+      "status": "UNVERIFIED",
+      "sourceType": "internal_analysis",
+      "observedAt": "2026-12-21",
+      "uncertainty": "hoog",
+      "summary": "Een kritische analyse van voorgestelde AI-verdienmodellen waarbij externe databronnen ontbreken en claims niet feitelijk kunnen worden onderbouwd.",
+      "caveat": "Zonder live webbronnen en geverifieerde cijfers kan dit item uitsluitend als hypothese worden beschouwd.",
+      "url": "https://eur-lex.europa.eu",
+      "evidenceLevel": "UNVERIFIED"
+    },
+    {
+      "id": "audit-item-002",
+      "title": "Naleving EU-regelgeving bij autonome AI-agenten",
+      "status": "UNVERIFIED",
+      "sourceType": "regulatory_framework",
+      "observedAt": "2026-12-21",
+      "uncertainty": "middel",
+      "summary": "Beoordeling van de juridische kaders rondom de inzet van AI-agenten in commerciële toepassingen op basis van bestaande Europese wetgeving.",
+      "caveat": "Betreft een algemene juridische duiding; concrete naleving per applicatie vereist individuele audits.",
+      "url": "https://eur-lex.europa.eu",
+      "evidenceLevel": "UNVERIFIED"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "section": "actions",
   "title": "Concrete acties & playbooks",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-21",
   "items": [
     {
       "id": "playbook-appstore-cal-ai",
@@ -164,6 +164,30 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "agency-saas-item-07",
+      "title": "AI-gestuurde rooster- en capaciteitsplanner voor regionale transporteurs",
+      "track": "Spoor 7: Logistieke micro-SaaS vanuit maatwerk dispatching",
+      "timeToFirstEuro": "6 weken",
+      "riskLevel": "Gemiddeld",
+      "fitReason": "Lokale transporteurs in BE en NL worstelen met ad-hoc planning en chauffeurstekorten; een maatwerk dispatch-tool is direct om te zetten naar abonnementssoftware.",
+      "steps": [
+        {
+          "id": "step-1",
+          "text": "Identificeer een terugkerend planningsprobleem bij een bestaande transportklant en bied een handmatige AI-pilot aan."
+        },
+        {
+          "id": "step-2",
+          "text": "Bouw een eenvoudige workflow-wrapper om AI-routes en beschikbaarheid te optimaliseren zonder direct complexe core code."
+        },
+        {
+          "id": "step-3",
+          "text": "Evalueer de pilot na 30 dagen, leg de basisfunctionaliteit vast in een herbruikbare codebase en factureer de eerste vaste maandfee."
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

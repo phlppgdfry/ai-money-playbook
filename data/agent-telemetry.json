@@ -1,8 +1,74 @@
 {
   "section": "agent-telemetry",
   "title": "Agent Activity, Costs & Reliability",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-21",
   "runs": [
+    {
+      "id": "run-mxxi30fp",
+      "date": "2026-12-21",
+      "week": "2026-W52",
+      "provider": "gemini",
+      "liveResearchPoolsUsed": 2,
+      "totalPools": 4,
+      "pools": [
+        {
+          "pool": "b2b-vertical-eu",
+          "live": false,
+          "source": "none"
+        },
+        {
+          "pool": "consumer-apps",
+          "live": true,
+          "source": "apple-itunes-public"
+        },
+        {
+          "pool": "distribution-deals",
+          "live": true,
+          "source": "hn-algolia-public"
+        },
+        {
+          "pool": "monetization-risks",
+          "live": false,
+          "source": "none"
+        }
+      ],
+      "quarantined": [
+        {
+          "agent": "experiment-kill-criteria-analyst",
+          "id": "engine-10-item-1",
+          "reasons": [
+            "percentage/conversieclaim zonder live bron"
+          ]
+        },
+        {
+          "agent": "experiment-kill-criteria-analyst",
+          "id": "engine-10-item-2",
+          "reasons": [
+            "percentage/conversieclaim zonder live bron"
+          ]
+        }
+      ],
+      "quotaExhausted": false,
+      "enginesExecuted": 12,
+      "itemsAdded": 11,
+      "costCapReached": false,
+      "failures": [
+        {
+          "agent": "competitor-complaint-miner",
+          "error": "Request naar https://generativelanguage.googleapis.com/v1beta/interactions mislukt na 3 pogingen: HTTP 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}"
+        },
+        {
+          "agent": "demand-wtp-validator",
+          "error": "Request naar https://generativelanguage.googleapis.com/v1beta/interactions mislukt na 3 pogingen: HTTP 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}"
+        },
+        {
+          "agent": "regulation-deadline-scout",
+          "error": "Request naar https://generativelanguage.googleapis.com/v1beta/interactions mislukt na 3 pogingen: HTTP 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}"
+        }
+      ],
+      "estimatedCostUsd": 0.0091,
+      "durationMs": 100642
+    },
     {
       "id": "run-mwwu8heq",
       "date": "2026-11-26",
