@@ -1,7 +1,7 @@
 {
   "section": "tips",
   "title": "Tips & tricks uit de praktijk",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-21",
   "items": [
     {
       "id": "tip-hard-paywall-5x",
@@ -96,6 +96,33 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "item-cust-acq-01",
+      "category": "Customer Acquisition & Sales Strategist",
+      "title": "Distributiestrategie heroverwegen nu AI-creatie gratis wordt",
+      "detail": "Nu AI de creatie van content en software nagenoeg kosteloos maakt, verschuift de waarde volledig naar distributie en doelgericht bereik, zoals besproken in actieve HN-discussies over toekomstige go-to-market modellen.",
+      "impact": "Hoog",
+      "addedAt": "2026-12-21",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "pricing-unit-economics-01",
+      "category": "Pricing & Unit Economics",
+      "title": "API-kostenbescherming door harde tokenlimieten per abonnementslaag",
+      "detail": "Het afdekken van onvoorspelbare LLM-inferencekosten vereist strikte quota per tier, gebaseerd op interne analyse zonder speculatieve marges.",
+      "impact": "Hoog",
+      "addedAt": "2026-12-21",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "pricing-unit-economics-02",
+      "category": "Pricing & Unit Economics",
+      "title": "Web-to-App marge-optimalisatie voor hogere nettoeigendom",
+      "detail": "Het omzeilen van appstore-commissies via webbetalingen wordt pas relevant bij stabiele schaal, gebaseerd op interne berekeningen.",
+      "impact": "Middel",
+      "addedAt": "2026-12-21",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

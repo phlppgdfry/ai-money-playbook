@@ -1,8 +1,23 @@
 {
   "section": "changelog",
   "title": "Wekelijkse agent-updates",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-21",
   "runs": [
+    {
+      "id": "weekly-2026-w52-30fq",
+      "date": "2026-12-21",
+      "week": "2026-W52",
+      "agent": "Playbook 2.0 Cloud Engines (12)",
+      "summary": "1. Money Leak Detector: +2 • 5. Distribution Arbitrage Analyst: +1 • 6. Agency-to-SaaS Opportunity Builder: +1 • 8. Customer Acquisition & Sales Strategist: +1 • 9. Pricing, Profitability & Unit Economics Analyst: +2 • 11. Evidence Verification & Source Quality Auditor: +2 • 12. Portfolio Learning & Capital Allocation Strategist: +2",
+      "itemsAdded": 11,
+      "sectionsTouched": [
+        "data/emerging.json",
+        "data/patterns.json",
+        "data/actions.json",
+        "data/tips.json",
+        "data/evidence.json"
+      ]
+    },
     {
       "id": "weekly-2026-w48-8her",
       "date": "2026-11-26",
