@@ -1,7 +1,7 @@
 {
   "section": "actions",
   "title": "Concrete acties & playbooks",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-28",
   "items": [
     {
       "id": "playbook-appstore-cal-ai",
@@ -164,6 +164,62 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "agency-saas-7",
+      "title": "AI-gedreven planningstool voor regionale groenvoorzieners en hoveniers",
+      "track": "Spoor 7: Van maatwerk planning naar verticale route- en capaciteits-SaaS",
+      "timeToFirstEuro": "3 maanden",
+      "riskLevel": "Gemiddeld",
+      "fitReason": "Lokale hoveniersbedrijven worstelen met dagelijkse routeplanning en materieelverdeling; een simpel agency-traject levert direct valideerde logica op voor een herhaalbare SaaS-oplossing.",
+      "steps": [
+        {
+          "id": "step-1",
+          "text": "Selecteer drie regionale hoveniersbedrijven en voer een handmatige pilot uit voor hun weekplanning."
+        },
+        {
+          "id": "step-2",
+          "text": "Identificeer de terugkerende knelpunten in reistijden en materiaaltoewijzing."
+        },
+        {
+          "id": "step-3",
+          "text": "Bouw een minimale webinterface gekoppeld aan een standaard route-API voor deze eerste gebruikers."
+        },
+        {
+          "id": "step-4",
+          "text": "Formaliseer het contract naar een vast maandelijks SaaS-abonnement na afronding van de pilot."
+        }
+      ],
+      "addedAt": "2026-12-28",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "agency-saas-8",
+      "title": "Geautomatiseerde inkoop- en margesysteem voor lokale installateurs",
+      "track": "Spoor 8: Van calculatie-service naar verticale inkoop-SaaS",
+      "timeToFirstEuro": "4 maanden",
+      "riskLevel": "Hoog",
+      "fitReason": "Installatiebedrijven verliezen marge door veranderende groothandelsprijzen; een dienst die offertes automatisch koppelt aan actuele groothandelscatalogi vormt de basis voor SaaS.",
+      "steps": [
+        {
+          "id": "step-1",
+          "text": "Start een adviestraject waarin de handmatige inkooplijsten van twee installateurs worden geanalyseerd."
+        },
+        {
+          "id": "step-2",
+          "text": "Ontwikkel een script dat prijsvariaties van veelgebruikte materialen dagelijks uitleest."
+        },
+        {
+          "id": "step-3",
+          "text": "Lever de output gedurende twee maanden als wekelijkse 'pricing update' rapportage."
+        },
+        {
+          "id": "step-4",
+          "text": "Migreer de rapportageomgeving naar een self-service dashboard met automatische waarschuwingen."
+        }
+      ],
+      "addedAt": "2026-12-28",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

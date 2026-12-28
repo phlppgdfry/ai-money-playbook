@@ -1,7 +1,7 @@
 {
   "section": "patterns",
   "title": "Patronen achter het succes",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-28",
   "items": [
     {
       "id": "distribution-beats-code",
@@ -109,6 +109,36 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "distribution-arbitrage-01",
+      "title": "Lokale Google Maps-audits als acquisitiekanaal voor AI-automatisering",
+      "category": "Distribution Arbitrage Analyst",
+      "summary": "Het systematisch identificeren van slecht scorende lokale ondernemingen via Google Maps om ze vervolgens te benaderen met gerichte AI-oplossingen.",
+      "mechanism": "Door handmatig of semi-geautomatiseerd lokale bedrijfsprofielen te screenen op ontbrekende data of slechte reviews, ontstaat een warme lijst van potentiële klanten voor AI-gedreven klantenservice of reputatiebeheer.",
+      "evidence": "Gebaseerd op operationele observaties binnen lokale markten zonder harde cijfermatige onderbouwing in de huidige dataset.",
+      "addedAt": "2026-12-28",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "portfolio-allocation-rule-focus-cap",
+      "title": "Strenge kapitaalstop bij meer dan twee parallelle experimenten",
+      "category": "Portfolio Learning & Capital Allocation",
+      "summary": "Beperk actieve operationele en kapitaalinjecties tot maximaal twee gevalideerde AI-sporen tegelijk om versnippering van schaarse middelen te voorkomen.",
+      "mechanism": "Door expliciet te kiezen voor een harde limiet van twee parallelle trajecten worden budget en ontwikkeluren niet verdund over marginale ideeën, wat de snelheid van validatie vergroot.",
+      "evidence": "Analyse op basis van interne portfolio-ervaringen; zonder externe live bron betreft dit een hypothetische allocatieregel.",
+      "addedAt": "2026-12-28",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "portfolio-learning-synergy-redirection",
+      "title": "Herallocatie van middelen op basis van cross-project lessen",
+      "category": "Portfolio Learning & Capital Allocation",
+      "summary": "Stuur kapitaal en tijd direct bij naar projecten die aantoonbaar profiteren van gedeelde componenten uit eerdere experimenten.",
+      "mechanism": "Lessen en herbruikbare modules uit eerdere kleinschalige projecten worden ingezet als hefboom voor nieuwe sporen, waardoor de initiële kapitaalbehoefte daalt.",
+      "evidence": "Logische deductie vanuit portfolio-beheer; geen externe verificatie beschikbaar.",
+      "addedAt": "2026-12-28",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "section": "pitfalls",
   "title": "Valkuilen & anti-patronen",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-28",
   "items": [
     {
       "id": "ai-app-retention-paradox",
@@ -87,6 +87,16 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "exp-designer-01",
+      "title": "Het 'Alleen maar vinkjes' validatie-experiment",
+      "severity": "hoog",
+      "myth": "Als honderd mensen in een Discord reageren met 'vet idee!', dan heb je product-market fit.",
+      "reality": "Positieve feedback kost de gebruiker geen moeite en biedt nul voorspellende waarde voor betalingsbereidheid. Zonder pre-orders of keiharde financiële intentie meet je slechts beleefdheid in plaats van marktvraag.",
+      "instead": "Stop direct met bouwen als de eerste 10 'geïnteresseerden' weigeren een symbolische euro of intentieverklaring te tekenen. Definieer vooraf een keihard stopcriterium: geen betaalde validatie binnen 14 dagen betekent dood of pivot.",
+      "addedAt": "2026-12-28",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

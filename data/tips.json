@@ -1,7 +1,7 @@
 {
   "section": "tips",
   "title": "Tips & tricks uit de praktijk",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-28",
   "items": [
     {
       "id": "tip-hard-paywall-5x",
@@ -96,6 +96,33 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "item-8-01",
+      "category": "Customer Acquisition & Sales",
+      "title": "Focus op niche-distributiekanalen nu AI de contentcreatie commoditiseert",
+      "detail": "Nu AI het genereren van output extreem goedkoop maakt, ligt de bottleneck volledig bij distributie; investeer in gerichte community-aanwezigheid in plaats van brede contentproductie.",
+      "impact": "Hoog",
+      "addedAt": "2026-12-28",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "engine-9-web-to-app-margin-analysis",
+      "category": "Pricing, Profitability & Unit Economics",
+      "title": "Web-to-App marge-optimalisatie voor kostenbesparing op appstores",
+      "detail": "Analyse van betalingsstromen via het web in plaats van directe in-app aankopen om commissiekosten van appstores te omzeilen en operationele marges te beschermen bij schaling.",
+      "impact": "Hoog",
+      "addedAt": "2026-12-28",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "engine-9-api-cost-protection-tiers",
+      "category": "Pricing, Profitability & Unit Economics",
+      "title": "API-kostenbescherming via gelaagde gebruikslimieten",
+      "detail": "Het afdekken van variabele LLM-kosten door harde limieten per abonnementslaag te implementeren om marge-erosie door zware gebruikers te voorkomen.",
+      "impact": "Hoog",
+      "addedAt": "2026-12-28",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }

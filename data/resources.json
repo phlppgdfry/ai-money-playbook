@@ -1,7 +1,7 @@
 {
   "section": "resources",
   "title": "Handige tools, bronnen & benchmarks",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-28",
   "items": [
     {
       "id": "res-trustmrr",
@@ -98,6 +98,16 @@
       "evidenceLevel": "VERIFIED",
       "auditedAt": "2026-11-26",
       "verificationNote": "Prijspagina gecontroleerd op 2026-11-26."
+    },
+    {
+      "id": "hn-distribution-discussion",
+      "name": "Hacker News AI Distribution Thread",
+      "category": "Market Research",
+      "pricing": "Free",
+      "url": "https://news.ycombinator.com/item?id=47112916",
+      "whyUseful": "Biedt een discussieplatform over hoe distributie verandert in een markt waar AI-creatie gratis wordt.",
+      "addedAt": "2026-12-28",
+      "evidenceLevel": "UNVERIFIED"
     }
   ]
 }

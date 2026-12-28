@@ -1,7 +1,7 @@
 {
   "section": "emerging",
   "title": "Nieuwe dingen & opkomende kansen",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-28",
   "items": [
     {
       "id": "outcome-based-pricing",
@@ -76,6 +76,28 @@
       "addedAt": "2026-11-26",
       "evidenceLevel": "HYPOTHESIS",
       "auditedAt": "2026-11-26"
+    },
+    {
+      "id": "gemiste-oproepen-lokale-dienstverlening",
+      "title": "Direct omzetverlies door gemiste oproepen bij loodgieters en elektriciens",
+      "stage": "Vroeg",
+      "horizon": "2026-2027",
+      "summary": "Lokale dienstverleners missen structureel inkomkomsten doordat telefoongesprepen tijdens klussen onbeantwoord blijven.",
+      "whyNow": "Consumenten haken direct af bij een gemiste oproep en bellen de concurrent; traditionele antwoorddiensten zijn te traag en duur.",
+      "example": "Een potentiële spoedklus van honderden euro's loopt mis simpelweg omdat de monteur onder de dakrand staat en de telefoon niet hoort.",
+      "addedAt": "2026-12-28",
+      "evidenceLevel": "HYPOTHESIS"
+    },
+    {
+      "id": "handmatige-dossiercontrole-zorg-en-welzijn",
+      "title": "Tijdslekkage bij handmatige dossiercontrole en administratieve intake in de zorg",
+      "stage": "Vroeg",
+      "horizon": "2026-2027",
+      "summary": "Zorgpraktijken en paramedici verliezen wekelijks vele uren aan het controleren en handmatig invoeren van patiëntendossiers en verwijsbrieven.",
+      "whyNow": "Regelgeving en declaratieregels worden complexer, terwijl reguliere EPD-software geen intelligente pre-check uitvoert.",
+      "example": "Een praktijkhouder spendeert avonden aan het rechtbrengen van administratieve omissies die een AI-filter vooraf had kunnen vangen.",
+      "addedAt": "2026-12-28",
+      "evidenceLevel": "HYPOTHESIS"
     }
   ]
 }
