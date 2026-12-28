@@ -1,8 +1,77 @@
 {
   "section": "agent-telemetry",
   "title": "Agent Activity, Costs & Reliability",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-28",
   "runs": [
+    {
+      "id": "run-my7jzxzb",
+      "date": "2026-12-28",
+      "week": "2026-W53",
+      "provider": "gemini",
+      "liveResearchPoolsUsed": 2,
+      "totalPools": 4,
+      "pools": [
+        {
+          "pool": "b2b-vertical-eu",
+          "live": false,
+          "source": "none"
+        },
+        {
+          "pool": "consumer-apps",
+          "live": true,
+          "source": "apple-itunes-public"
+        },
+        {
+          "pool": "distribution-deals",
+          "live": true,
+          "source": "hn-algolia-public"
+        },
+        {
+          "pool": "monetization-risks",
+          "live": false,
+          "source": "none"
+        }
+      ],
+      "quarantined": [
+        {
+          "agent": "regulation-deadline-scout",
+          "id": "regulation-scout-01",
+          "reasons": [
+            "percentage/conversieclaim zonder live bron"
+          ]
+        },
+        {
+          "agent": "regulation-deadline-scout",
+          "id": "regulation-scout-02",
+          "reasons": [
+            "bijna-duplicaat van 'peppol-efacturatie-b2b-verplichting'"
+          ]
+        },
+        {
+          "agent": "experiment-kill-criteria-analyst",
+          "id": "exp-designer-02",
+          "reasons": [
+            "bedrag/omzetclaim zonder live bron"
+          ]
+        }
+      ],
+      "quotaExhausted": false,
+      "enginesExecuted": 12,
+      "itemsAdded": 16,
+      "costCapReached": false,
+      "failures": [
+        {
+          "agent": "demand-wtp-validator",
+          "error": "Kandidaat 'lensai-identifier-image-search' afgewezen: Ontbrekend verplicht veld 'teamSize'"
+        },
+        {
+          "agent": "demand-wtp-validator",
+          "error": "Kandidaat 'scan-search-identify-anything' afgewezen: Ontbrekend verplicht veld 'teamSize'"
+        }
+      ],
+      "estimatedCostUsd": 0.0161,
+      "durationMs": 104749
+    },
     {
       "id": "run-mwwu8heq",
       "date": "2026-11-26",
